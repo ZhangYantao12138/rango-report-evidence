@@ -1,0 +1,166 @@
+{
+  "verified": true,
+  "results": [
+    {
+      "scope": "historical round",
+      "n_pairs": 92,
+      "n_theorems": 37,
+      "A": 16,
+      "D": 15,
+      "difference_pp": -1.0869565217391304,
+      "theorem_cluster_bootstrap_95_pp": [
+        -5.0,
+        2.247191011235955
+      ],
+      "paired_outcomes": {
+        "both": 13,
+        "only_A": 3,
+        "only_D": 2,
+        "neither": 74
+      },
+      "costs": {
+        "A": {
+          "calls": 1570,
+          "input_tokens": 3538901,
+          "output_tokens": 49395,
+          "backend_checks": 1109,
+          "blocked_duplicates": 0,
+          "repeated_backend_failures": 284,
+          "elapsed_seconds": 1987.2733582609762,
+          "incomplete_usage_runs": 0
+        },
+        "D": {
+          "calls": 1957,
+          "input_tokens": 3958973,
+          "output_tokens": 71846,
+          "backend_checks": 1018,
+          "blocked_duplicates": 382,
+          "repeated_backend_failures": 0,
+          "elapsed_seconds": 2646.91809228099,
+          "incomplete_usage_runs": 0
+        }
+      }
+    },
+    {
+      "scope": "one new seed round",
+      "n_pairs": 92,
+      "n_theorems": 37,
+      "A": 10,
+      "D": 11,
+      "difference_pp": 1.0869565217391304,
+      "theorem_cluster_bootstrap_95_pp": [
+        0.0,
+        3.409090909090909
+      ],
+      "paired_outcomes": {
+        "both": 8,
+        "only_A": 2,
+        "only_D": 3,
+        "neither": 79
+      },
+      "costs": {
+        "A": {
+          "calls": 1542,
+          "input_tokens": 3465092,
+          "output_tokens": 50701,
+          "backend_checks": 1024,
+          "blocked_duplicates": 0,
+          "repeated_backend_failures": 269,
+          "elapsed_seconds": 1895.6848511510027,
+          "incomplete_usage_runs": 0
+        },
+        "D": {
+          "calls": 1894,
+          "input_tokens": 3727924,
+          "output_tokens": 73024,
+          "backend_checks": 975,
+          "blocked_duplicates": 320,
+          "repeated_backend_failures": 0,
+          "elapsed_seconds": 2508.771207374,
+          "incomplete_usage_runs": 0
+        }
+      }
+    },
+    {
+      "scope": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "n_pairs": 49,
+      "n_theorems": 25,
+      "A": 7,
+      "D": 9,
+      "difference_pp": 4.081632653061225,
+      "theorem_cluster_bootstrap_95_pp": [
+        0.0,
+        10.204081632653061
+      ],
+      "paired_outcomes": {
+        "both": 6,
+        "only_A": 1,
+        "only_D": 3,
+        "neither": 39
+      },
+      "costs": {
+        "A": {
+          "calls": 851,
+          "input_tokens": 1753386,
+          "output_tokens": 16917,
+          "backend_checks": 596,
+          "blocked_duplicates": 0,
+          "repeated_backend_failures": 65,
+          "elapsed_seconds": 743.1809611260005,
+          "incomplete_usage_runs": 0
+        },
+        "D": {
+          "calls": 909,
+          "input_tokens": 1535836,
+          "output_tokens": 19031,
+          "backend_checks": 674,
+          "blocked_duplicates": 49,
+          "repeated_backend_failures": 0,
+          "elapsed_seconds": 769.8464400319992,
+          "incomplete_usage_runs": 0
+        }
+      }
+    },
+    {
+      "scope": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "n_pairs": 43,
+      "n_theorems": 22,
+      "A": 3,
+      "D": 2,
+      "difference_pp": -2.3255813953488373,
+      "theorem_cluster_bootstrap_95_pp": [
+        -7.142857142857143,
+        0.0
+      ],
+      "paired_outcomes": {
+        "both": 2,
+        "only_A": 1,
+        "only_D": 0,
+        "neither": 40
+      },
+      "costs": {
+        "A": {
+          "calls": 691,
+          "input_tokens": 1711706,
+          "output_tokens": 33784,
+          "backend_checks": 428,
+          "blocked_duplicates": 0,
+          "repeated_backend_failures": 204,
+          "elapsed_seconds": 1152.5038900250024,
+          "incomplete_usage_runs": 0
+        },
+        "D": {
+          "calls": 985,
+          "input_tokens": 2192088,
+          "output_tokens": 53993,
+          "backend_checks": 301,
+          "blocked_duplicates": 271,
+          "repeated_backend_failures": 0,
+          "elapsed_seconds": 1738.924767342001,
+          "incomplete_usage_runs": 0
+        }
+      }
+    }
+  ],
+  "scope": "New seeds on the same 92 slots. All second-round outcomes are excluded."
+}

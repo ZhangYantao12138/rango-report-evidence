@@ -1,0 +1,195 @@
+{
+  "experiment": "new-theorems",
+  "verified": true,
+  "completed_runs": 800,
+  "project_counts": {
+    "dblib": 30,
+    "ext-lib": 29,
+    "hoare-tut": 12,
+    "huffman": 29
+  },
+  "paired_first_model_inputs": {
+    "equal": 400
+  },
+  "aggregate": {
+    "n_pairs": 400,
+    "n_theorems": 100,
+    "difference_pp": 0.25,
+    "paired_95_pp": [
+      -1.25,
+      1.75
+    ],
+    "source_file_cluster_95_pp": [
+      -0.974025974025974,
+      1.6666666666666667
+    ],
+    "outcomes": {
+      "both": 22,
+      "control_only": 7,
+      "candidate_only": 8,
+      "neither": 363
+    },
+    "costs": {
+      "A": {
+        "calls": 6868,
+        "input_tokens": 16773889,
+        "output_tokens": 217692,
+        "backend_checks": 4792,
+        "repeated_backend_failures": 1481,
+        "proposed_backend_repeats": 1481,
+        "blocked_duplicates": 0,
+        "elapsed_seconds": 8400.724477389995,
+        "coq_rejections": 3983,
+        "input_validation_rejections": 2076,
+        "model_inputs_with_history": 6355,
+        "successes": 29,
+        "incomplete_usage_runs": 0,
+        "terminations": {
+          "max_rollouts": 371,
+          "proved": 29
+        }
+      },
+      "D": {
+        "calls": 9016,
+        "input_tokens": 19436658,
+        "output_tokens": 313331,
+        "backend_checks": 4549,
+        "repeated_backend_failures": 0,
+        "proposed_backend_repeats": 1905,
+        "blocked_duplicates": 1905,
+        "elapsed_seconds": 11111.806540764996,
+        "coq_rejections": 3473,
+        "input_validation_rejections": 2562,
+        "model_inputs_with_history": 8006,
+        "successes": 30,
+        "incomplete_usage_runs": 0,
+        "terminations": {
+          "max_rollouts": 366,
+          "proved": 30,
+          "max_calls": 4
+        }
+      }
+    }
+  },
+  "by_model": {
+    "Qwen/Qwen2.5-Coder-7B-Instruct": {
+      "n_pairs": 200,
+      "n_theorems": 100,
+      "difference_pp": -0.5,
+      "paired_95_pp": [
+        -3.5,
+        2.5
+      ],
+      "source_file_cluster_95_pp": [
+        -3.6458333333333335,
+        2.857142857142857
+      ],
+      "outcomes": {
+        "both": 16,
+        "control_only": 5,
+        "candidate_only": 4,
+        "neither": 175
+      },
+      "costs": {
+        "A": {
+          "calls": 3497,
+          "input_tokens": 8424958,
+          "output_tokens": 72240,
+          "backend_checks": 2630,
+          "repeated_backend_failures": 485,
+          "proposed_backend_repeats": 485,
+          "blocked_duplicates": 0,
+          "elapsed_seconds": 3461.431940394,
+          "coq_rejections": 2102,
+          "input_validation_rejections": 867,
+          "model_inputs_with_history": 3248,
+          "successes": 21,
+          "incomplete_usage_runs": 0,
+          "terminations": {
+            "max_rollouts": 179,
+            "proved": 21
+          }
+        },
+        "D": {
+          "calls": 3877,
+          "input_tokens": 7697685,
+          "output_tokens": 81094,
+          "backend_checks": 2631,
+          "repeated_backend_failures": 0,
+          "proposed_backend_repeats": 339,
+          "blocked_duplicates": 339,
+          "elapsed_seconds": 3582.9150526469966,
+          "coq_rejections": 2058,
+          "input_validation_rejections": 907,
+          "model_inputs_with_history": 3252,
+          "successes": 20,
+          "incomplete_usage_runs": 0,
+          "terminations": {
+            "max_rollouts": 180,
+            "proved": 20
+          }
+        }
+      }
+    },
+    "deepseek-ai/deepseek-coder-6.7b-instruct": {
+      "n_pairs": 200,
+      "n_theorems": 100,
+      "difference_pp": 1.0,
+      "paired_95_pp": [
+        -1.0,
+        3.0
+      ],
+      "source_file_cluster_95_pp": [
+        -0.9900990099009901,
+        2.9411764705882355
+      ],
+      "outcomes": {
+        "both": 6,
+        "control_only": 2,
+        "candidate_only": 4,
+        "neither": 188
+      },
+      "costs": {
+        "A": {
+          "calls": 3371,
+          "input_tokens": 8348931,
+          "output_tokens": 145452,
+          "backend_checks": 2162,
+          "repeated_backend_failures": 996,
+          "proposed_backend_repeats": 996,
+          "blocked_duplicates": 0,
+          "elapsed_seconds": 4939.292536996001,
+          "coq_rejections": 1881,
+          "input_validation_rejections": 1209,
+          "model_inputs_with_history": 3107,
+          "successes": 8,
+          "incomplete_usage_runs": 0,
+          "terminations": {
+            "max_rollouts": 192,
+            "proved": 8
+          }
+        },
+        "D": {
+          "calls": 5139,
+          "input_tokens": 11738973,
+          "output_tokens": 232237,
+          "backend_checks": 1918,
+          "repeated_backend_failures": 0,
+          "proposed_backend_repeats": 1566,
+          "blocked_duplicates": 1566,
+          "elapsed_seconds": 7528.891488117999,
+          "coq_rejections": 1415,
+          "input_validation_rejections": 1655,
+          "model_inputs_with_history": 4754,
+          "successes": 10,
+          "incomplete_usage_runs": 0,
+          "terminations": {
+            "max_rollouts": 186,
+            "proved": 10,
+            "max_calls": 4
+          }
+        }
+      }
+    }
+  }
+}

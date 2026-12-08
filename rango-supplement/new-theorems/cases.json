@@ -1,0 +1,3372 @@
+{
+  "cases": [
+    {
+      "case_id": "e2f7b16bd87a9509",
+      "task_id": "test:134",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "6f2dba5d551890ae",
+      "task_id": "test:134",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "08c867aad20836b8",
+      "task_id": "test:134",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "6b6ddc22106f90b0",
+      "task_id": "test:134",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "292764b1377c8002",
+      "task_id": "test:6502",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "70f6bc7d934712e0",
+      "task_id": "test:6502",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "9776e72cda2ac016",
+      "task_id": "test:6502",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "5ea9646f6a19d451",
+      "task_id": "test:6502",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "7409d4405aadadc9",
+      "task_id": "test:205",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "5938dabd59b616e5",
+      "task_id": "test:205",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "11ab41ccc994de15",
+      "task_id": "test:205",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "6f53388bf8d1ea37",
+      "task_id": "test:205",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "21bc9758a9a758f8",
+      "task_id": "test:8573",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "289d719329aec1c1",
+      "task_id": "test:8573",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "75a3150e255e91de",
+      "task_id": "test:8573",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "d9acdcdcd4a3f8ad",
+      "task_id": "test:8573",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "1ac928ee6aa32b55",
+      "task_id": "test:6530",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "c339d2c99d34c83e12996fba3a09c532c5242d50e4bb5205f8daad3a6f9ab029"
+    },
+    {
+      "case_id": "15087372ebf46c18",
+      "task_id": "test:6530",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "c339d2c99d34c83e12996fba3a09c532c5242d50e4bb5205f8daad3a6f9ab029"
+    },
+    {
+      "case_id": "533a6668ab15fa79",
+      "task_id": "test:6530",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "c339d2c99d34c83e12996fba3a09c532c5242d50e4bb5205f8daad3a6f9ab029"
+    },
+    {
+      "case_id": "3b55c9fa85ca69bc",
+      "task_id": "test:6530",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "c339d2c99d34c83e12996fba3a09c532c5242d50e4bb5205f8daad3a6f9ab029"
+    },
+    {
+      "case_id": "c5fea34c6a740a87",
+      "task_id": "test:1404",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "df32e27788d67d5fc2ce9593fa3262521617a6f736e5b83db72391c14174e2a9"
+    },
+    {
+      "case_id": "c0b88efba19e8b98",
+      "task_id": "test:1404",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "df32e27788d67d5fc2ce9593fa3262521617a6f736e5b83db72391c14174e2a9"
+    },
+    {
+      "case_id": "a1525b57de2193db",
+      "task_id": "test:1404",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "df32e27788d67d5fc2ce9593fa3262521617a6f736e5b83db72391c14174e2a9"
+    },
+    {
+      "case_id": "22954a9412e34216",
+      "task_id": "test:1404",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "df32e27788d67d5fc2ce9593fa3262521617a6f736e5b83db72391c14174e2a9"
+    },
+    {
+      "case_id": "7d2908ca47f5d784",
+      "task_id": "test:3268",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "f9f2a602621484c1",
+      "task_id": "test:3268",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "9883f0fa2cf38a48",
+      "task_id": "test:3268",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "9dbb82a0cee171a7",
+      "task_id": "test:3268",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "dde32c57c99cffa5",
+      "task_id": "test:6524",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "b0a4a9b4a78b28f9",
+      "task_id": "test:6524",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "2ef2a57f93547fa9",
+      "task_id": "test:6524",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "0fab1b0695e18128",
+      "task_id": "test:6524",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "49399da4fbf73533",
+      "task_id": "test:5765",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "6679c27183ef7410",
+      "task_id": "test:5765",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "2a50596c3ae5df6a",
+      "task_id": "test:5765",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "7e310e12fb8f6d8f",
+      "task_id": "test:5765",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "cfb565d94d1d6783",
+      "task_id": "test:3394",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "85078521faea938b73d8875680187a385dcddc845947b1842aa9c712dd6c9a40"
+    },
+    {
+      "case_id": "1bec9af88bdb4aa6",
+      "task_id": "test:3394",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "85078521faea938b73d8875680187a385dcddc845947b1842aa9c712dd6c9a40"
+    },
+    {
+      "case_id": "7efbb6bd58ca978e",
+      "task_id": "test:3394",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "85078521faea938b73d8875680187a385dcddc845947b1842aa9c712dd6c9a40"
+    },
+    {
+      "case_id": "481dd9de581803eb",
+      "task_id": "test:3394",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "85078521faea938b73d8875680187a385dcddc845947b1842aa9c712dd6c9a40"
+    },
+    {
+      "case_id": "5b8378a81a9b7021",
+      "task_id": "test:8569",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "a7ab67e8c754fe2d",
+      "task_id": "test:8569",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "76fa04ba63a3e0f4",
+      "task_id": "test:8569",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "abd8ffc06b763f3b",
+      "task_id": "test:8569",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "8268c64ae6e27a08",
+      "task_id": "test:8547",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "f34de99b450072db",
+      "task_id": "test:8547",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "afe5611ae0dee3b9",
+      "task_id": "test:8547",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "fca54deb42f230d2",
+      "task_id": "test:8547",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "f56c38c91a315152",
+      "task_id": "test:9186",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "eb9b0fef9c612876",
+      "task_id": "test:9186",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "e8e652c4a6d9a9a0",
+      "task_id": "test:9186",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "f9b77f0c0c90722b",
+      "task_id": "test:9186",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "b94a80bc52b290df",
+      "task_id": "test:5057",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "4f09afef33ce76f084abcac4d11434be9493ae1bbbaf76bf7f41ab5b19997eb7"
+    },
+    {
+      "case_id": "fb9326f36db5b949",
+      "task_id": "test:5057",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "4f09afef33ce76f084abcac4d11434be9493ae1bbbaf76bf7f41ab5b19997eb7"
+    },
+    {
+      "case_id": "da0465970ea6aedb",
+      "task_id": "test:5057",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "4f09afef33ce76f084abcac4d11434be9493ae1bbbaf76bf7f41ab5b19997eb7"
+    },
+    {
+      "case_id": "9b0d96c47a4a7710",
+      "task_id": "test:5057",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "4f09afef33ce76f084abcac4d11434be9493ae1bbbaf76bf7f41ab5b19997eb7"
+    },
+    {
+      "case_id": "87e15523ca8ca479",
+      "task_id": "test:9105",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "21ef3bd431689c97",
+      "task_id": "test:9105",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "01904fc6168748fe",
+      "task_id": "test:9105",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "f12ae671acf7da72",
+      "task_id": "test:9105",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "6d7e2d0a711ed557",
+      "task_id": "test:921",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "3cd643206b50404a",
+      "task_id": "test:921",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "3228aeb60bbaebcd",
+      "task_id": "test:921",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "bc140b222520b8c6",
+      "task_id": "test:921",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "a8ad59879632587f",
+      "task_id": "test:8862",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "8721d31609c56739",
+      "task_id": "test:8862",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "a7dfdb6cdd31e3f8",
+      "task_id": "test:8862",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "3e9dd1370466248b",
+      "task_id": "test:8862",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "8dc0465d60cbc5e5",
+      "task_id": "test:7776",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "f75070929ef01c23",
+      "task_id": "test:7776",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "b927ce62bc0d72b0",
+      "task_id": "test:7776",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "9695352a487393c2",
+      "task_id": "test:7776",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "615be81c32726e14",
+      "task_id": "test:1807",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "cc7cb3b5bc3e4c84",
+      "task_id": "test:1807",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "e1ce492ca82f50ad",
+      "task_id": "test:1807",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "88d2ed0bf6eae404",
+      "task_id": "test:1807",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "49c5030b05b8cf39",
+      "task_id": "test:5481",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "77153a37c811ced2",
+      "task_id": "test:5481",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "49c7e0e1ce1cb4f0",
+      "task_id": "test:5481",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "75676946529ebbbe",
+      "task_id": "test:5481",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "a469979eb9b80ed6",
+      "task_id": "test:249",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "248bfefd5616fe4b",
+      "task_id": "test:249",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "78e0324ccbd8427d",
+      "task_id": "test:249",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "f6f13a837ef8f744",
+      "task_id": "test:249",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "fa9e38f8820f261e",
+      "task_id": "test:81",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "f3ed7586618f1928ee71a1ffdabff6fda9375402b3644ef1c4613405d6519422"
+    },
+    {
+      "case_id": "0c057714d3fd6516",
+      "task_id": "test:81",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "f3ed7586618f1928ee71a1ffdabff6fda9375402b3644ef1c4613405d6519422"
+    },
+    {
+      "case_id": "e1ed502790a51d67",
+      "task_id": "test:81",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "f3ed7586618f1928ee71a1ffdabff6fda9375402b3644ef1c4613405d6519422"
+    },
+    {
+      "case_id": "829407b73f738c84",
+      "task_id": "test:81",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "f3ed7586618f1928ee71a1ffdabff6fda9375402b3644ef1c4613405d6519422"
+    },
+    {
+      "case_id": "6af8480ff962cfa9",
+      "task_id": "test:8536",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "690197659d0b1a4e",
+      "task_id": "test:8536",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "458f3e3f42f21719",
+      "task_id": "test:8536",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "0c86c33a49e1d665",
+      "task_id": "test:8536",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "edb7ecba355efeba",
+      "task_id": "test:10206",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "9c5c95f53d6df5df",
+      "task_id": "test:10206",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "65078b2de9dbd096",
+      "task_id": "test:10206",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "a7e06b6c8d55f40a",
+      "task_id": "test:10206",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "186089d66b4c756e",
+      "task_id": "test:3520",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "a7fed3d2cabe5bb0",
+      "task_id": "test:3520",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "6e4297a7a0206ead",
+      "task_id": "test:3520",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "b1c209ff62c90d8a",
+      "task_id": "test:3520",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "e1c7435a921293cf",
+      "task_id": "test:368",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "637a1dacbffc36f31af9e9794e90cfb6273c90ad71033bea099172b713bbbe52"
+    },
+    {
+      "case_id": "4c16b156f5f84ebb",
+      "task_id": "test:368",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "637a1dacbffc36f31af9e9794e90cfb6273c90ad71033bea099172b713bbbe52"
+    },
+    {
+      "case_id": "d35df8f442413cea",
+      "task_id": "test:368",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "637a1dacbffc36f31af9e9794e90cfb6273c90ad71033bea099172b713bbbe52"
+    },
+    {
+      "case_id": "392cfc1302680a88",
+      "task_id": "test:368",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "637a1dacbffc36f31af9e9794e90cfb6273c90ad71033bea099172b713bbbe52"
+    },
+    {
+      "case_id": "f1bbdcd25be59b94",
+      "task_id": "test:6488",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "4abeb102d91a724a",
+      "task_id": "test:6488",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "3b0d7793bf5f655c",
+      "task_id": "test:6488",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "034da55ed6796d43",
+      "task_id": "test:6488",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "e61661c90b1ab939",
+      "task_id": "test:7457",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "decdd9ed6027a07d",
+      "task_id": "test:7457",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "307639e6fcd481c2",
+      "task_id": "test:7457",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "72aa3dfab4c18efc",
+      "task_id": "test:7457",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e401d08cba1bb38c7f93bedb28192be9ac7922afa0957ffff7a2cb7c284251a5"
+    },
+    {
+      "case_id": "f408eec6f6125533",
+      "task_id": "test:378",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "ed7da9ee1653d7f7",
+      "task_id": "test:378",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "67626b08193633df",
+      "task_id": "test:378",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "e9dccf8be7ad3293",
+      "task_id": "test:378",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "b0ba860b2dfe149d",
+      "task_id": "test:2338",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "3a2be0f7d5b6888b2ecb8b62cf41fb45f13c6ef0ca83bdf6df3bb6b51121f14f"
+    },
+    {
+      "case_id": "8963a028a013d818",
+      "task_id": "test:2338",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "3a2be0f7d5b6888b2ecb8b62cf41fb45f13c6ef0ca83bdf6df3bb6b51121f14f"
+    },
+    {
+      "case_id": "534cea66bc059233",
+      "task_id": "test:2338",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "3a2be0f7d5b6888b2ecb8b62cf41fb45f13c6ef0ca83bdf6df3bb6b51121f14f"
+    },
+    {
+      "case_id": "9160f269b3bc88e2",
+      "task_id": "test:2338",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "3a2be0f7d5b6888b2ecb8b62cf41fb45f13c6ef0ca83bdf6df3bb6b51121f14f"
+    },
+    {
+      "case_id": "32b00592bdc68bf5",
+      "task_id": "test:2104",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "26aff0f7fca211e4",
+      "task_id": "test:2104",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "7e05f920a03bb9f0",
+      "task_id": "test:2104",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "624c49c07e219b10",
+      "task_id": "test:2104",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "d0f74c0d91b9866f",
+      "task_id": "test:1844",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "d4c93f8a18de614757e8e6ff6988c7cd6525210876a894b23f164e4c9a1333ec"
+    },
+    {
+      "case_id": "8d51a896f3ea8140",
+      "task_id": "test:1844",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "d4c93f8a18de614757e8e6ff6988c7cd6525210876a894b23f164e4c9a1333ec"
+    },
+    {
+      "case_id": "a2ef2ba8e6fd6a96",
+      "task_id": "test:1844",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "d4c93f8a18de614757e8e6ff6988c7cd6525210876a894b23f164e4c9a1333ec"
+    },
+    {
+      "case_id": "9a31bbe3f46bda5b",
+      "task_id": "test:1844",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "d4c93f8a18de614757e8e6ff6988c7cd6525210876a894b23f164e4c9a1333ec"
+    },
+    {
+      "case_id": "747d546285d836be",
+      "task_id": "test:5627",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "0e7bb51312b1fe08",
+      "task_id": "test:5627",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "3431663d4ddcdb23",
+      "task_id": "test:5627",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "b9bd54c986438520",
+      "task_id": "test:5627",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "f5b79491979dae09",
+      "task_id": "test:5350",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "5ef7e95ef7f9558b",
+      "task_id": "test:5350",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "787db9b7b0175e73",
+      "task_id": "test:5350",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "1b03643d1a2fd4a0",
+      "task_id": "test:5350",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "01b6fc0c88010f28",
+      "task_id": "test:1513",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "a02df3d395e5c946",
+      "task_id": "test:1513",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "89e7fe20c12c14da",
+      "task_id": "test:1513",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "3cde1d1422d5b363",
+      "task_id": "test:1513",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "c9cd2447444c6bb2",
+      "task_id": "test:3230",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "82fc2114fe96d5c9",
+      "task_id": "test:3230",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "00eb98177729002c",
+      "task_id": "test:3230",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "50dbcd834f9fc1b4",
+      "task_id": "test:3230",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "09683eba2bbd14aa",
+      "task_id": "test:9541",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "14833948121a271f",
+      "task_id": "test:9541",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "6f20fbb8445532f9",
+      "task_id": "test:9541",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "41da33062cb711d5",
+      "task_id": "test:9541",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "e50c2aeb715bb544",
+      "task_id": "test:5013",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "0e1978dc370aec97",
+      "task_id": "test:5013",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "d5751dab52768506",
+      "task_id": "test:5013",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "e926155e2b7a149f",
+      "task_id": "test:5013",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "38ded7fb977d07f3",
+      "task_id": "test:7931",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "be1871e6a9f20198",
+      "task_id": "test:7931",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "eca77387e7ce8724",
+      "task_id": "test:7931",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "ce88d50f77aaf0a4",
+      "task_id": "test:7931",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "8517fb046061164c",
+      "task_id": "test:4165",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "89e9512c6cb20f9b",
+      "task_id": "test:4165",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "4d36bb6dcaa605ea",
+      "task_id": "test:4165",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "f97ef7aa85c5685a",
+      "task_id": "test:4165",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "8ed326df238daf9e",
+      "task_id": "test:4314",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "5f978c30d6db7943",
+      "task_id": "test:4314",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "125dfb170446715d",
+      "task_id": "test:4314",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "b8db41aeb6a55a25",
+      "task_id": "test:4314",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "495cd1ef0acf6cff",
+      "task_id": "test:3699",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "5dc3d0bfdb9037dc",
+      "task_id": "test:3699",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "2a3c68249ea8e6ff",
+      "task_id": "test:3699",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "26d97f410bf5f70b",
+      "task_id": "test:3699",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "757ea559cc5f8c3f",
+      "task_id": "test:2550",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "c752caef69b14263",
+      "task_id": "test:2550",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "7ace39de175a86a3",
+      "task_id": "test:2550",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "fc6a90c2069e04ba",
+      "task_id": "test:2550",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "8a06c6ad8f472e04",
+      "task_id": "test:7026",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "824f7fcaf678aa83",
+      "task_id": "test:7026",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "2ed58a29b47a37bf",
+      "task_id": "test:7026",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "4d467aeb82230168",
+      "task_id": "test:7026",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "f457ddb47f6eb8fc",
+      "task_id": "test:4159",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "856236d158140058",
+      "task_id": "test:4159",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "6e8f1369237c7d00",
+      "task_id": "test:4159",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "6ecc3acb88008341",
+      "task_id": "test:4159",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "fe34cc6ee83a547e",
+      "task_id": "test:5921",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "4b2b6048f2d29c3b",
+      "task_id": "test:5921",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "5f7744a797b3c519",
+      "task_id": "test:5921",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "a82e2644d109802f",
+      "task_id": "test:5921",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "1c277a105cbb34ba",
+      "task_id": "test:8403",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "01bf51a7b2759d75",
+      "task_id": "test:8403",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "47877bb82bae0cd5",
+      "task_id": "test:8403",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "ef2226dd6ae72082",
+      "task_id": "test:8403",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "72910d0e20c3cb2b",
+      "task_id": "test:1351",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "0c18b76c9584a09b",
+      "task_id": "test:1351",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "306455a4636d19fc",
+      "task_id": "test:1351",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "74667d8c1f820329",
+      "task_id": "test:1351",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "41d3f8cdb38a7641",
+      "task_id": "test:1507",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "87c49369ae8a95e5",
+      "task_id": "test:1507",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "d0f0f2ac5e1ce5d1",
+      "task_id": "test:1507",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "c96d48d3e1a83608",
+      "task_id": "test:1507",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "643f48c30417e9e3",
+      "task_id": "test:6210",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "38b414068902aa1a702faf8d3805dd6113ddec4cc7ac7b1aafae3ece7bee9767"
+    },
+    {
+      "case_id": "180581478c62ddfc",
+      "task_id": "test:6210",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "38b414068902aa1a702faf8d3805dd6113ddec4cc7ac7b1aafae3ece7bee9767"
+    },
+    {
+      "case_id": "b79a17ccf656e749",
+      "task_id": "test:6210",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "38b414068902aa1a702faf8d3805dd6113ddec4cc7ac7b1aafae3ece7bee9767"
+    },
+    {
+      "case_id": "14437482fc43784a",
+      "task_id": "test:6210",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "38b414068902aa1a702faf8d3805dd6113ddec4cc7ac7b1aafae3ece7bee9767"
+    },
+    {
+      "case_id": "bfda5c000caf974c",
+      "task_id": "test:1718",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "64822f69c92a91ac",
+      "task_id": "test:1718",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "27b255c70a4c276a",
+      "task_id": "test:1718",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "8cf2ebec9f2fc569",
+      "task_id": "test:1718",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "a72dad568d49f48b",
+      "task_id": "test:5010",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "6379063fd57fed83",
+      "task_id": "test:5010",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "30997fe26f877a5f",
+      "task_id": "test:5010",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "5f1d0f0a37665a4c",
+      "task_id": "test:5010",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "d525a06181d301b1",
+      "task_id": "test:6254",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "d68a66d1b1fdf4b8de51bd56c7b18b889b9b6b539aa5458f6b9fb1347b670e5d"
+    },
+    {
+      "case_id": "5735bcf661996902",
+      "task_id": "test:6254",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "d68a66d1b1fdf4b8de51bd56c7b18b889b9b6b539aa5458f6b9fb1347b670e5d"
+    },
+    {
+      "case_id": "4679e67127e4b587",
+      "task_id": "test:6254",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "d68a66d1b1fdf4b8de51bd56c7b18b889b9b6b539aa5458f6b9fb1347b670e5d"
+    },
+    {
+      "case_id": "df4ec19932a6651e",
+      "task_id": "test:6254",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "d68a66d1b1fdf4b8de51bd56c7b18b889b9b6b539aa5458f6b9fb1347b670e5d"
+    },
+    {
+      "case_id": "78bb9458fc0c64ec",
+      "task_id": "test:9061",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "995c0490973107baee0bfa8842f4eb769a919b39580f81102f61aaaaede0cc5d"
+    },
+    {
+      "case_id": "f1e68dd4d69ad126",
+      "task_id": "test:9061",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "995c0490973107baee0bfa8842f4eb769a919b39580f81102f61aaaaede0cc5d"
+    },
+    {
+      "case_id": "522a947581d4dcbc",
+      "task_id": "test:9061",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "995c0490973107baee0bfa8842f4eb769a919b39580f81102f61aaaaede0cc5d"
+    },
+    {
+      "case_id": "c122d3739cdd7bba",
+      "task_id": "test:9061",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "995c0490973107baee0bfa8842f4eb769a919b39580f81102f61aaaaede0cc5d"
+    },
+    {
+      "case_id": "1b589cc48f78287b",
+      "task_id": "test:3594",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "ae0ba68da03fab6e",
+      "task_id": "test:3594",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "006aec4799e8f187",
+      "task_id": "test:3594",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "5f1ee4aa5614d583",
+      "task_id": "test:3594",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "87a42cf182a0eaca",
+      "task_id": "test:8259",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "14d8b8d0181fc6f308f5aded1b69fb2192a127ae9632e100a84125563c469682"
+    },
+    {
+      "case_id": "9d3ef2778109d581",
+      "task_id": "test:8259",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "14d8b8d0181fc6f308f5aded1b69fb2192a127ae9632e100a84125563c469682"
+    },
+    {
+      "case_id": "5f4df73b60b27962",
+      "task_id": "test:8259",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "14d8b8d0181fc6f308f5aded1b69fb2192a127ae9632e100a84125563c469682"
+    },
+    {
+      "case_id": "d65f4cec40e65396",
+      "task_id": "test:8259",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "14d8b8d0181fc6f308f5aded1b69fb2192a127ae9632e100a84125563c469682"
+    },
+    {
+      "case_id": "0ab8ee2d029f82e9",
+      "task_id": "test:8310",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "3ab8b81dff5e0037",
+      "task_id": "test:8310",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "ff6e9dc7fb017d56",
+      "task_id": "test:8310",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "686631e779798354",
+      "task_id": "test:8310",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "c5d4fb34a1674489",
+      "task_id": "test:933",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "fb2fa28fbecbd863",
+      "task_id": "test:933",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "3b651ab0a30373df",
+      "task_id": "test:933",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "febe37575d14c972",
+      "task_id": "test:933",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "62b775edcc43c1bf",
+      "task_id": "test:9068",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "aae0d4441e44b05b",
+      "task_id": "test:9068",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "46dc49c943965534",
+      "task_id": "test:9068",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "be14c40cafa2e99d",
+      "task_id": "test:9068",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "2b27e0e1df05a098",
+      "task_id": "test:2224",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "c35645fc364c24c0",
+      "task_id": "test:2224",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "9851850ad70185be",
+      "task_id": "test:2224",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "21a1fb8f9f972d47",
+      "task_id": "test:2224",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "ba64e0fb4d7490dd4be8d99e0529e62dd99c50c0da0bb9a6114bac337195321d"
+    },
+    {
+      "case_id": "ecae306d7f1af91a",
+      "task_id": "test:7312",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "8a71826af51ec405",
+      "task_id": "test:7312",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "aae08e34391593a5",
+      "task_id": "test:7312",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "cedcc6eed5c44f04",
+      "task_id": "test:7312",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "9f82708e2b3e94d9",
+      "task_id": "test:4847",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "cc9dfbd51248e302",
+      "task_id": "test:4847",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "8c3b65318a93b593",
+      "task_id": "test:4847",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "d44ad815b008f73c",
+      "task_id": "test:4847",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "7548cac01a8d1cde",
+      "task_id": "test:3144",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "54edbae9987b47c9",
+      "task_id": "test:3144",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "c330667ddc2a5912",
+      "task_id": "test:3144",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "632993ae5eb5d595",
+      "task_id": "test:3144",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "95d44cf62a910f1f",
+      "task_id": "test:6718",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "d6a7d4261c55636f",
+      "task_id": "test:6718",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "583addca86c337c6",
+      "task_id": "test:6718",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "4f17ef626e15679d",
+      "task_id": "test:6718",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "a38e56964085d53c",
+      "task_id": "test:514",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "1443871ca55502b0541d702a485c40e7f0c3efc1bb77455adb2ff78a6bd8889f"
+    },
+    {
+      "case_id": "5a0cc1d3026d603d",
+      "task_id": "test:514",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "1443871ca55502b0541d702a485c40e7f0c3efc1bb77455adb2ff78a6bd8889f"
+    },
+    {
+      "case_id": "71d1e3f2de1a6af3",
+      "task_id": "test:514",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "1443871ca55502b0541d702a485c40e7f0c3efc1bb77455adb2ff78a6bd8889f"
+    },
+    {
+      "case_id": "1766a4203be58852",
+      "task_id": "test:514",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "1443871ca55502b0541d702a485c40e7f0c3efc1bb77455adb2ff78a6bd8889f"
+    },
+    {
+      "case_id": "ee6b4925cb4f60ef",
+      "task_id": "test:7156",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "811cde93cde055bbbcf1cdef6983d14c5c72d40fe014d0699832ba9800b922bb"
+    },
+    {
+      "case_id": "2d1984913437e776",
+      "task_id": "test:7156",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "811cde93cde055bbbcf1cdef6983d14c5c72d40fe014d0699832ba9800b922bb"
+    },
+    {
+      "case_id": "893053ff39cbea8c",
+      "task_id": "test:7156",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "811cde93cde055bbbcf1cdef6983d14c5c72d40fe014d0699832ba9800b922bb"
+    },
+    {
+      "case_id": "bab8ad2fb27a23d4",
+      "task_id": "test:7156",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "811cde93cde055bbbcf1cdef6983d14c5c72d40fe014d0699832ba9800b922bb"
+    },
+    {
+      "case_id": "0a6eb6c5d0886bf0",
+      "task_id": "test:343",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "7549587a87b5bf95",
+      "task_id": "test:343",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "8c2ee7c6c56a31d0",
+      "task_id": "test:343",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "165d2f65703a51f3",
+      "task_id": "test:343",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "c196162e09b49140",
+      "task_id": "test:8728",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "8f0bfc37fca4f8a0",
+      "task_id": "test:8728",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "4853952f4409171e",
+      "task_id": "test:8728",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "e4e84cbe604c6a0c",
+      "task_id": "test:8728",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "c6ddc1319ebc57e9",
+      "task_id": "test:10217",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "886373a1d5a2fd1e",
+      "task_id": "test:10217",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "0563e51a414a0356",
+      "task_id": "test:10217",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "96c9d8094fad423c",
+      "task_id": "test:10217",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "cfee1aac226c7661",
+      "task_id": "test:3856",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "39f9b1a2574bf26e",
+      "task_id": "test:3856",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "320a945ec7dd3a21",
+      "task_id": "test:3856",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "48ba3913d051a98b",
+      "task_id": "test:3856",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "e84d906ddf91321f",
+      "task_id": "test:8996",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "d128e184339e08dd",
+      "task_id": "test:8996",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "861cfd2ad2a21247",
+      "task_id": "test:8996",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "0f67a1e0e43c2178",
+      "task_id": "test:8996",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "e9c1596d48defc8b",
+      "task_id": "test:5409",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "536bab91a433905b31726bf9c4ba1feb2f240f63ab90e7f4cd7a3b346ab48f40"
+    },
+    {
+      "case_id": "289cc2718fb9fbcf",
+      "task_id": "test:5409",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "536bab91a433905b31726bf9c4ba1feb2f240f63ab90e7f4cd7a3b346ab48f40"
+    },
+    {
+      "case_id": "653ebe6204624efa",
+      "task_id": "test:5409",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "536bab91a433905b31726bf9c4ba1feb2f240f63ab90e7f4cd7a3b346ab48f40"
+    },
+    {
+      "case_id": "5f1dea181a94e369",
+      "task_id": "test:5409",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "536bab91a433905b31726bf9c4ba1feb2f240f63ab90e7f4cd7a3b346ab48f40"
+    },
+    {
+      "case_id": "6bad100156d011a6",
+      "task_id": "test:1880",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "d6d7930152d6d4ac",
+      "task_id": "test:1880",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "1c8f35cd44900822",
+      "task_id": "test:1880",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "95f5ec9a59f4c600",
+      "task_id": "test:1880",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "f3d994d7ee827369",
+      "task_id": "test:2494",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "1ad0e0b6652a67b5",
+      "task_id": "test:2494",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "8dafaec26eeadb37",
+      "task_id": "test:2494",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "164df395b15336bd",
+      "task_id": "test:2494",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "e6a2f32039f61d7e",
+      "task_id": "test:8379",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "1437040626806ff8",
+      "task_id": "test:8379",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "7209c73ef2b9534b",
+      "task_id": "test:8379",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "7675f5a504857a27",
+      "task_id": "test:8379",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "15e5114ce2aeed6d",
+      "task_id": "test:7016",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "1ed3a913485b6c55",
+      "task_id": "test:7016",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "cb878f1f4def1e2c",
+      "task_id": "test:7016",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "7d170246484b617f",
+      "task_id": "test:7016",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "958f820b56b4159c",
+      "task_id": "test:9779",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "29593a66a874619a",
+      "task_id": "test:9779",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "ee1a787444f9cf88",
+      "task_id": "test:9779",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "49d0d623b1b27d05",
+      "task_id": "test:9779",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "47d0ebb0458c626430d33d4df09f84a1ed5db1703335ab15ccfaa22ff9c74cdf"
+    },
+    {
+      "case_id": "93755082947fafa2",
+      "task_id": "test:9664",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "9a9910ee5c160d704eedb41093748dffa6befcfcec755fd8cf113d6bd028713c"
+    },
+    {
+      "case_id": "21b5ff9f368bda3f",
+      "task_id": "test:9664",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "9a9910ee5c160d704eedb41093748dffa6befcfcec755fd8cf113d6bd028713c"
+    },
+    {
+      "case_id": "6be7107cc2f016fd",
+      "task_id": "test:9664",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "9a9910ee5c160d704eedb41093748dffa6befcfcec755fd8cf113d6bd028713c"
+    },
+    {
+      "case_id": "bc923088e7d26151",
+      "task_id": "test:9664",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "9a9910ee5c160d704eedb41093748dffa6befcfcec755fd8cf113d6bd028713c"
+    },
+    {
+      "case_id": "889cf70c4b34c6f8",
+      "task_id": "test:8324",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "f7fb6d43d76dc1a5",
+      "task_id": "test:8324",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "c8b4071d51ad69ed",
+      "task_id": "test:8324",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "93939d771497087b",
+      "task_id": "test:8324",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "e7d49e999caec830",
+      "task_id": "test:4717",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "2315dad268bc32af",
+      "task_id": "test:4717",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "0c20f4562112692c",
+      "task_id": "test:4717",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "94bbb62aafba0528",
+      "task_id": "test:4717",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "19f8f4e966b36be2",
+      "task_id": "test:3016",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "622d60e4c076054514e505c71f3442959ac34860a4357b19bf65357a3e306876"
+    },
+    {
+      "case_id": "95accc1d3b854d60",
+      "task_id": "test:3016",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "622d60e4c076054514e505c71f3442959ac34860a4357b19bf65357a3e306876"
+    },
+    {
+      "case_id": "787275e613a3ad8b",
+      "task_id": "test:3016",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "622d60e4c076054514e505c71f3442959ac34860a4357b19bf65357a3e306876"
+    },
+    {
+      "case_id": "00104c8966b1744e",
+      "task_id": "test:3016",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "622d60e4c076054514e505c71f3442959ac34860a4357b19bf65357a3e306876"
+    },
+    {
+      "case_id": "e7e22ca3f052a240",
+      "task_id": "test:3422",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "52c29cb88eb8f8b5",
+      "task_id": "test:3422",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "0452315adb13abdd",
+      "task_id": "test:3422",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "0d27c42c502a9bb6",
+      "task_id": "test:3422",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "053f1e4f4f0c475c",
+      "task_id": "test:944",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "2e9147764b90b4bf",
+      "task_id": "test:944",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "3a72f53b2ab16b0b",
+      "task_id": "test:944",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "59992f922bfcd189",
+      "task_id": "test:944",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "a399e91ae516a21b",
+      "task_id": "test:4920",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "68e38a30c89a92d0",
+      "task_id": "test:4920",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "3987ffd7fe1b6536",
+      "task_id": "test:4920",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "8e220e6a8b965615",
+      "task_id": "test:4920",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "09d0084df8cbc97b",
+      "task_id": "test:110",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "255a71d78c474e67885ee76ad72ce052cfa7e80d9ef7e38fbb7bc7a1d82753f1"
+    },
+    {
+      "case_id": "f88e264afb00a6e1",
+      "task_id": "test:110",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "255a71d78c474e67885ee76ad72ce052cfa7e80d9ef7e38fbb7bc7a1d82753f1"
+    },
+    {
+      "case_id": "040f1bce6b875bc6",
+      "task_id": "test:110",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "255a71d78c474e67885ee76ad72ce052cfa7e80d9ef7e38fbb7bc7a1d82753f1"
+    },
+    {
+      "case_id": "1b5de8b5785c278a",
+      "task_id": "test:110",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "255a71d78c474e67885ee76ad72ce052cfa7e80d9ef7e38fbb7bc7a1d82753f1"
+    },
+    {
+      "case_id": "0750d5ed7a78698f",
+      "task_id": "test:2566",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "7b93549542049c13",
+      "task_id": "test:2566",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "9b8287bb2e03123a",
+      "task_id": "test:2566",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "b846efa55a624dde",
+      "task_id": "test:2566",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "eb9ce14844d27d88",
+      "task_id": "test:3380",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "1074ea616072fcd3",
+      "task_id": "test:3380",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "b9b9865dd2de41c6",
+      "task_id": "test:3380",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "8106ec48253d29c1",
+      "task_id": "test:3380",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "8c4ae052398dc965",
+      "task_id": "test:3663",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "86fdcb7e9840e21e",
+      "task_id": "test:3663",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "c7d35d81a83bcb59",
+      "task_id": "test:3663",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "ee6b83c94276f843",
+      "task_id": "test:3663",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "927b7488c8c8c197",
+      "task_id": "test:5047",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "19cd37b3415e94d9",
+      "task_id": "test:5047",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "70e943ee834aa126",
+      "task_id": "test:5047",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "9b5427dafd3296c7",
+      "task_id": "test:5047",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "37c722953455dfa5",
+      "task_id": "test:7274",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "2c8cf90d9cbb3223",
+      "task_id": "test:7274",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "6aeaa4e6a0d0856f",
+      "task_id": "test:7274",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "830497d9194b0f39",
+      "task_id": "test:7274",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "f548e1faf6699d9c",
+      "task_id": "test:8362",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "aa5bdb42fdb4d158d1e309cfd7684bcfa08f9bffcaa1ab3a9500b67302132074"
+    },
+    {
+      "case_id": "7511eb3e74283b43",
+      "task_id": "test:8362",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "aa5bdb42fdb4d158d1e309cfd7684bcfa08f9bffcaa1ab3a9500b67302132074"
+    },
+    {
+      "case_id": "e24894a4bbccc8b0",
+      "task_id": "test:8362",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "aa5bdb42fdb4d158d1e309cfd7684bcfa08f9bffcaa1ab3a9500b67302132074"
+    },
+    {
+      "case_id": "e9cb5f3e404baae7",
+      "task_id": "test:8362",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "aa5bdb42fdb4d158d1e309cfd7684bcfa08f9bffcaa1ab3a9500b67302132074"
+    },
+    {
+      "case_id": "b06bd92502df536c",
+      "task_id": "test:7751",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "7dbe2934d08c0ba5",
+      "task_id": "test:7751",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "c9550dbc34e96978",
+      "task_id": "test:7751",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "9a7683d11233e6a9",
+      "task_id": "test:7751",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "7f3b13bc9560d6c6",
+      "task_id": "test:90",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "78949cecdfa818de",
+      "task_id": "test:90",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "1aec1ac94b0c8b91",
+      "task_id": "test:90",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "6445b06faef69d17",
+      "task_id": "test:90",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "e9e640a8a4e95361",
+      "task_id": "test:2952",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "51ceea11dd85edfc",
+      "task_id": "test:2952",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "68d784d1cc426b03",
+      "task_id": "test:2952",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "aaa2e1d01d758125",
+      "task_id": "test:2952",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "bbbe7b57aad32540",
+      "task_id": "test:8613",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "287c4ffb6738f1eb",
+      "task_id": "test:8613",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "5b3a0022fb796782",
+      "task_id": "test:8613",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "6aef2de27bc09358",
+      "task_id": "test:8613",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "b66b7a8bb2707f741fef66d0595cf015a1f1945d06b39f6df9cc93a0818a6b5f"
+    },
+    {
+      "case_id": "ef42435fd3babd4f",
+      "task_id": "test:6586",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "4cdae38d567ccee7",
+      "task_id": "test:6586",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "73157b20bca297b3",
+      "task_id": "test:6586",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "b07dbe462b2159c5",
+      "task_id": "test:6586",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "b0761620c4ce2f7e",
+      "task_id": "test:5535",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "a4be10c11c966bd7",
+      "task_id": "test:5535",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "d05e8c55f48f0715",
+      "task_id": "test:5535",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "e1dbccdfcadb6190",
+      "task_id": "test:5535",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "dce9d7deeef5352f",
+      "task_id": "test:1530",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "8f6f63cfb0e6e269",
+      "task_id": "test:1530",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "d31025ae9c0dfee8",
+      "task_id": "test:1530",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "06b88b0d549e60f4",
+      "task_id": "test:1530",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "e10a9af9cf252023",
+      "task_id": "test:7363",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "b4f3de9a0be6b511",
+      "task_id": "test:7363",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "2ea67c0105769d36",
+      "task_id": "test:7363",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "a646811accd4a053",
+      "task_id": "test:7363",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "fa29ac36d80ab8c7",
+      "task_id": "test:5687",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "167ad0485174515a",
+      "task_id": "test:5687",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "3b44434b3d96d970",
+      "task_id": "test:5687",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "b60d5ff57f0323e0",
+      "task_id": "test:5687",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    }
+  ],
+  "project_counts": {
+    "dblib": 30,
+    "ext-lib": 29,
+    "hoare-tut": 12,
+    "huffman": 29
+  },
+  "targets": [
+    "test:134",
+    "test:6502",
+    "test:205",
+    "test:8573",
+    "test:6530",
+    "test:1404",
+    "test:3268",
+    "test:6524",
+    "test:5765",
+    "test:3394",
+    "test:8569",
+    "test:8547",
+    "test:9186",
+    "test:5057",
+    "test:9105",
+    "test:921",
+    "test:8862",
+    "test:7776",
+    "test:1807",
+    "test:5481",
+    "test:249",
+    "test:81",
+    "test:8536",
+    "test:10206",
+    "test:3520",
+    "test:368",
+    "test:6488",
+    "test:7457",
+    "test:378",
+    "test:2338",
+    "test:2104",
+    "test:1844",
+    "test:5627",
+    "test:5350",
+    "test:1513",
+    "test:3230",
+    "test:9541",
+    "test:5013",
+    "test:7931",
+    "test:4165",
+    "test:4314",
+    "test:3699",
+    "test:2550",
+    "test:7026",
+    "test:4159",
+    "test:5921",
+    "test:8403",
+    "test:1351",
+    "test:1507",
+    "test:6210",
+    "test:1718",
+    "test:5010",
+    "test:6254",
+    "test:9061",
+    "test:3594",
+    "test:8259",
+    "test:8310",
+    "test:933",
+    "test:9068",
+    "test:2224",
+    "test:7312",
+    "test:4847",
+    "test:3144",
+    "test:6718",
+    "test:514",
+    "test:7156",
+    "test:343",
+    "test:8728",
+    "test:10217",
+    "test:3856",
+    "test:8996",
+    "test:5409",
+    "test:1880",
+    "test:2494",
+    "test:8379",
+    "test:7016",
+    "test:9779",
+    "test:9664",
+    "test:8324",
+    "test:4717",
+    "test:3016",
+    "test:3422",
+    "test:944",
+    "test:4920",
+    "test:110",
+    "test:2566",
+    "test:3380",
+    "test:3663",
+    "test:5047",
+    "test:7274",
+    "test:8362",
+    "test:7751",
+    "test:90",
+    "test:2952",
+    "test:8613",
+    "test:6586",
+    "test:5535",
+    "test:1530",
+    "test:7363",
+    "test:5687"
+  ],
+  "seeds": [
+    587,
+    588
+  ],
+  "sampling_seed": 58720261205,
+  "target_selection_method": "Draw without replacement, cycling across projects until a project exhausts its unseen, retrieval-ready pool.",
+  "native_result_files_scanned_for_prior_exposure": 1964,
+  "excluded_test_ids": [
+    "test:10310",
+    "test:1055",
+    "test:1354",
+    "test:1533",
+    "test:1701",
+    "test:1827",
+    "test:2176",
+    "test:231",
+    "test:242",
+    "test:259",
+    "test:2710",
+    "test:2925",
+    "test:3007",
+    "test:3093",
+    "test:3332",
+    "test:3461",
+    "test:3588",
+    "test:39",
+    "test:3907",
+    "test:3943",
+    "test:4629",
+    "test:4853",
+    "test:4895",
+    "test:4924",
+    "test:5038",
+    "test:5122",
+    "test:5325",
+    "test:5449",
+    "test:5509",
+    "test:5733",
+    "test:5913",
+    "test:6015",
+    "test:6075",
+    "test:6424",
+    "test:664",
+    "test:718",
+    "test:7273",
+    "test:7754",
+    "test:7775",
+    "test:7800",
+    "test:7924",
+    "test:8156",
+    "test:8285",
+    "test:8424",
+    "test:8948",
+    "test:9018",
+    "test:927",
+    "test:9306",
+    "test:9323",
+    "test:9782"
+  ],
+  "skipped_missing_metadata_or_retrieval": []
+}

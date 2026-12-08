@@ -1,0 +1,388 @@
+{
+  "source_archives": [
+    {
+      "path": "rango-study-evidence.zip",
+      "sha256": "2d1e4aa81829b29d654c5c7ae804dd604073f97113852b9b1c095e93f1d8871c"
+    },
+    {
+      "path": "rango-repetition108-evidence-v1.zip",
+      "sha256": "3788350fa8166f4b708137b0af6ed70c3b6977377aacd06e77bb17c4e8dc5149"
+    }
+  ],
+  "rows_read": {
+    "primary": 600,
+    "development": 432,
+    "remaining": 184,
+    "physical_runs": 1216
+  },
+  "scope": {
+    "primary_theorems": 50,
+    "development_theorems": 41,
+    "remaining_theorems": 37,
+    "shared_theorems": 28,
+    "union_theorems": 50
+  },
+  "usage_accounting": "Every raw row calls/input_tokens/output_tokens agrees with its complete generation events.",
+  "all_recorded_usage_complete": true,
+  "infrastructure_errors": 0,
+  "first_control_content_replays": {
+    "exact": 200,
+    "total": 200
+  },
+  "history_delivery_on_development_repeats": {
+    "repeated_events": 405,
+    "prior_pair_present": 404
+  },
+  "legacy_vs_backend_only_repeat_discrepancies": [
+    {
+      "task_id": "test:3007",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 587,
+      "legacy_flag_count": 2,
+      "backend_only_recomputed": 1
+    }
+  ],
+  "paired_contrasts": {
+    "primary": [
+      {
+        "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "n_pairs": 100,
+        "n_theorems": 50,
+        "a": "baseline",
+        "b": "memory",
+        "difference_pp": 2.0,
+        "paired_outcomes": {
+          "neither": 87,
+          "both": 9,
+          "b_only": 3,
+          "a_only": 1
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          -2.0,
+          6.0
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      },
+      {
+        "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+        "n_pairs": 100,
+        "n_theorems": 50,
+        "a": "baseline",
+        "b": "memory",
+        "difference_pp": -4.0,
+        "paired_outcomes": {
+          "neither": 88,
+          "both": 4,
+          "a_only": 6,
+          "b_only": 2
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          -11.0,
+          2.0
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      }
+    ],
+    "development": [
+      {
+        "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "n_pairs": 51,
+        "n_theorems": 26,
+        "a": "A",
+        "b": "D",
+        "difference_pp": 1.9607843137254901,
+        "paired_outcomes": {
+          "neither": 48,
+          "b_only": 2,
+          "a_only": 1
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          0.0,
+          6.0
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      },
+      {
+        "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+        "n_pairs": 57,
+        "n_theorems": 29,
+        "a": "A",
+        "b": "D",
+        "difference_pp": 7.017543859649122,
+        "paired_outcomes": {
+          "neither": 52,
+          "both": 1,
+          "b_only": 4
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          1.7241379310344827,
+          14.285714285714286
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      }
+    ],
+    "remaining": [
+      {
+        "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "n_pairs": 49,
+        "n_theorems": 25,
+        "a": "A",
+        "b": "D",
+        "difference_pp": -4.081632653061225,
+        "paired_outcomes": {
+          "neither": 37,
+          "a_only": 3,
+          "both": 8,
+          "b_only": 1
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          -10.638297872340425,
+          0.0
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      },
+      {
+        "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+        "n_pairs": 43,
+        "n_theorems": 22,
+        "a": "A",
+        "b": "D",
+        "difference_pp": 2.3255813953488373,
+        "paired_outcomes": {
+          "neither": 37,
+          "both": 5,
+          "b_only": 1
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          0.0,
+          7.142857142857143
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      }
+    ],
+    "combined": [
+      {
+        "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+        "n_pairs": 100,
+        "n_theorems": 50,
+        "a": "A",
+        "b": "D",
+        "difference_pp": -1.0,
+        "paired_outcomes": {
+          "neither": 85,
+          "b_only": 3,
+          "a_only": 4,
+          "both": 8
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          -5.0,
+          2.0
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      },
+      {
+        "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+        "n_pairs": 100,
+        "n_theorems": 50,
+        "a": "A",
+        "b": "D",
+        "difference_pp": 5.0,
+        "paired_outcomes": {
+          "neither": 89,
+          "both": 6,
+          "b_only": 5
+        },
+        "conditional_cluster_bootstrap_95_pp": [
+          1.0,
+          9.0
+        ],
+        "warning": "Post-selection scopes are descriptive; these intervals do not correct strategy or cohort selection."
+      }
+    ]
+  },
+  "repeat_examples": [
+    {
+      "task_id": "test:2176",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "event_index": 14,
+      "tactic": "intros [H1 H2].",
+      "diagnostic": "Not an inductive product.\nNot an inductive product.",
+      "prior_pair_in_sent_context": true
+    },
+    {
+      "task_id": "test:2176",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "seed": 588,
+      "event_index": 20,
+      "tactic": "rewrite makeTrans_leftTrans.",
+      "diagnostic": "Found no subterm matching \"makeTrans ?t ?t0\" in the current goal.\nFound no subterm matching \"makeTrans ?t ?t0\" in the current goal.",
+      "prior_pair_in_sent_context": true
+    },
+    {
+      "task_id": "test:3588",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "seed": 588,
+      "event_index": 6,
+      "tactic": "apply equiv_hlist_app.",
+      "diagnostic": "The variable equiv_hlist_app was not found in the current environment.\nThe variable equiv_hlist_app was not found in the current environment.",
+      "prior_pair_in_sent_context": true
+    }
+  ],
+  "limitations": [
+    "No model or Coq execution was performed in this review.",
+    "Independent proof compilation is supported by archived verification records, not newly rerun.",
+    "No additional unique theorem, memory-size arm or larger-model arm was run."
+  ],
+  "sensitivity_excluding_five_exposed": [
+    {
+      "study": "primary",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "arm": "baseline",
+      "runs": 90,
+      "successes": 8,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 5
+    },
+    {
+      "study": "primary",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "arm": "latest",
+      "runs": 90,
+      "successes": 7,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 6
+    },
+    {
+      "study": "primary",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "arm": "memory",
+      "runs": 90,
+      "successes": 10,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 8
+    },
+    {
+      "study": "primary",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "arm": "baseline",
+      "runs": 90,
+      "successes": 8,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 5
+    },
+    {
+      "study": "primary",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "arm": "latest",
+      "runs": 90,
+      "successes": 6,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 5
+    },
+    {
+      "study": "primary",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "arm": "memory",
+      "runs": 90,
+      "successes": 6,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 5
+    },
+    {
+      "study": "followup_combined",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "arm": "A",
+      "runs": 90,
+      "successes": 10,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 8
+    },
+    {
+      "study": "followup_combined",
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "arm": "D",
+      "runs": 90,
+      "successes": 9,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 8
+    },
+    {
+      "study": "followup_combined",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "arm": "A",
+      "runs": 90,
+      "successes": 6,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 5
+    },
+    {
+      "study": "followup_combined",
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "arm": "D",
+      "runs": 90,
+      "successes": 10,
+      "unique_theorems": 45,
+      "full50_atleast_one_seed_solved_theorems": 10
+    }
+  ],
+  "sensitivity_note": "Primary exclusion reproduces the predeclared sensitivity; followup exclusion is a new post-hoc descriptive check.",
+  "followup_project_breakdown": [
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "project": "dblib",
+      "runs_per_arm": 26,
+      "a_successes": 3,
+      "d_successes": 2
+    },
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "project": "ext-lib",
+      "runs_per_arm": 24,
+      "a_successes": 5,
+      "d_successes": 4
+    },
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "project": "hoare-tut",
+      "runs_per_arm": 26,
+      "a_successes": 4,
+      "d_successes": 5
+    },
+    {
+      "model": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "project": "huffman",
+      "runs_per_arm": 24,
+      "a_successes": 0,
+      "d_successes": 0
+    },
+    {
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "project": "dblib",
+      "runs_per_arm": 26,
+      "a_successes": 1,
+      "d_successes": 3
+    },
+    {
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "project": "ext-lib",
+      "runs_per_arm": 24,
+      "a_successes": 2,
+      "d_successes": 4
+    },
+    {
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "project": "hoare-tut",
+      "runs_per_arm": 26,
+      "a_successes": 3,
+      "d_successes": 4
+    },
+    {
+      "model": "deepseek-ai/deepseek-coder-6.7b-instruct",
+      "project": "huffman",
+      "runs_per_arm": 24,
+      "a_successes": 0,
+      "d_successes": 0
+    }
+  ]
+}

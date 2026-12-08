@@ -1,0 +1,146 @@
+{
+  "experiment": "larger-model",
+  "verified": true,
+  "completed_runs": 200,
+  "project_counts": {
+    "hoare-tut": 13,
+    "dblib": 13,
+    "ext-lib": 12,
+    "huffman": 12
+  },
+  "paired_first_model_inputs": {
+    "equal": 100
+  },
+  "aggregate": {
+    "n_pairs": 100,
+    "n_theorems": 50,
+    "difference_pp": 2.0,
+    "paired_95_pp": [
+      -4.0,
+      9.0
+    ],
+    "source_file_cluster_95_pp": [
+      -1.8518518518518519,
+      6.25
+    ],
+    "outcomes": {
+      "both": 15,
+      "control_only": 3,
+      "candidate_only": 5,
+      "neither": 77
+    },
+    "costs": {
+      "baseline": {
+        "calls": 2065,
+        "input_tokens": 3278810,
+        "output_tokens": 43129,
+        "backend_checks": 1698,
+        "repeated_backend_failures": 252,
+        "proposed_backend_repeats": 252,
+        "blocked_duplicates": 0,
+        "elapsed_seconds": 2957.8713333080054,
+        "coq_rejections": 993,
+        "input_validation_rejections": 367,
+        "model_inputs_with_history": 0,
+        "successes": 18,
+        "incomplete_usage_runs": 0,
+        "terminations": {
+          "max_rollouts": 82,
+          "proved": 18
+        }
+      },
+      "memory": {
+        "calls": 1734,
+        "input_tokens": 4340848,
+        "output_tokens": 38627,
+        "backend_checks": 1464,
+        "repeated_backend_failures": 256,
+        "proposed_backend_repeats": 256,
+        "blocked_duplicates": 0,
+        "elapsed_seconds": 3119.1036999479916,
+        "coq_rejections": 1073,
+        "input_validation_rejections": 270,
+        "model_inputs_with_history": 1585,
+        "successes": 20,
+        "incomplete_usage_runs": 0,
+        "terminations": {
+          "context_budget": 1,
+          "max_rollouts": 79,
+          "proved": 20
+        }
+      }
+    }
+  },
+  "by_model": {
+    "Qwen/Qwen2.5-Coder-14B-Instruct": {
+      "n_pairs": 100,
+      "n_theorems": 50,
+      "difference_pp": 2.0,
+      "paired_95_pp": [
+        -4.0,
+        9.0
+      ],
+      "source_file_cluster_95_pp": [
+        -1.8518518518518519,
+        6.25
+      ],
+      "outcomes": {
+        "both": 15,
+        "control_only": 3,
+        "candidate_only": 5,
+        "neither": 77
+      },
+      "costs": {
+        "baseline": {
+          "calls": 2065,
+          "input_tokens": 3278810,
+          "output_tokens": 43129,
+          "backend_checks": 1698,
+          "repeated_backend_failures": 252,
+          "proposed_backend_repeats": 252,
+          "blocked_duplicates": 0,
+          "elapsed_seconds": 2957.8713333080054,
+          "coq_rejections": 993,
+          "input_validation_rejections": 367,
+          "model_inputs_with_history": 0,
+          "successes": 18,
+          "incomplete_usage_runs": 0,
+          "terminations": {
+            "max_rollouts": 82,
+            "proved": 18
+          }
+        },
+        "memory": {
+          "calls": 1734,
+          "input_tokens": 4340848,
+          "output_tokens": 38627,
+          "backend_checks": 1464,
+          "repeated_backend_failures": 256,
+          "proposed_backend_repeats": 256,
+          "blocked_duplicates": 0,
+          "elapsed_seconds": 3119.1036999479916,
+          "coq_rejections": 1073,
+          "input_validation_rejections": 270,
+          "model_inputs_with_history": 1585,
+          "successes": 20,
+          "incomplete_usage_runs": 0,
+          "terminations": {
+            "context_budget": 1,
+            "max_rollouts": 79,
+            "proved": 20
+          }
+        }
+      }
+    }
+  },
+  "memory_effect_14B_minus_7B": {
+    "difference_in_effects_pp": 0.0,
+    "paired_95_pp": [
+      -6.0,
+      6.0
+    ],
+    "cross_checkpoint_first_message_counts": {
+      "equal": 200
+    }
+  }
+}

@@ -1,0 +1,2064 @@
+{
+  "created_utc": "2026-12-07T03:04:41.578926+00:00",
+  "scope": "Qwen2.5-Coder-14B-Instruct baseline versus Memory on the original 50 theorem targets",
+  "analysis_code_sha256": "2c02a1b58ea1b9d65cb096fec3833fcaafe019120d085ce7ac858f314f296f71",
+  "derived_composition": null,
+  "source_commit": "bb09fece62cbe31ef823f2940cad4a8957e42d4d",
+  "recorded_runs": 200,
+  "expected_runs": 200,
+  "complete_and_all_successes_independently_verified": true,
+  "strategies": {
+    "baseline": {
+      "recorded_runs": 100,
+      "expected_runs": 100,
+      "claimed_successes": 18,
+      "independently_verified_successes": 18,
+      "backend_repeated_failures": 252,
+      "model_generations": 2065,
+      "proof_paths_started": 1378,
+      "coq_checks": 1698,
+      "input_format_rejections": 367,
+      "duplicate_proposals": 252,
+      "intercepted_duplicates": 0,
+      "input_tokens": 3278810,
+      "output_tokens": 43129,
+      "search_seconds": 2957.8713333080054,
+      "incomplete_usage_runs": 0,
+      "infrastructure_error_runs": 0,
+      "terminations": {
+        "max_rollouts": 82,
+        "proved": 18
+      },
+      "historical_A_trace_exact_matches": 0
+    },
+    "memory": {
+      "recorded_runs": 100,
+      "expected_runs": 100,
+      "claimed_successes": 20,
+      "independently_verified_successes": 20,
+      "backend_repeated_failures": 256,
+      "model_generations": 1734,
+      "proof_paths_started": 1364,
+      "coq_checks": 1464,
+      "input_format_rejections": 270,
+      "duplicate_proposals": 256,
+      "intercepted_duplicates": 0,
+      "input_tokens": 4340848,
+      "output_tokens": 38627,
+      "search_seconds": 3119.1036999479907,
+      "incomplete_usage_runs": 0,
+      "infrastructure_error_runs": 0,
+      "terminations": {
+        "max_rollouts": 79,
+        "proved": 20,
+        "context_budget": 1
+      },
+      "historical_A_trace_exact_matches": 0
+    }
+  },
+  "eligible_candidates": [],
+  "promoted_candidate": null,
+  "per_run_audit": [
+    {
+      "case_id": "00a8b910845828ac",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "00a8b910845828ac",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "018d99314a240130",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "018d99314a240130",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0374909880a291d9",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0374909880a291d9",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "04c5cafa9fe95d33",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "04c5cafa9fe95d33",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0697b0c35c9b325d",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 5,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0697b0c35c9b325d",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "069cd4ad0859e0a2",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 28,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "069cd4ad0859e0a2",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0b37a1e0eee2843d",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 36,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0b37a1e0eee2843d",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0bc0502fecf542d9",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0bc0502fecf542d9",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 6,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0dafcbf3caf4699d",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "0dafcbf3caf4699d",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "119f73501597a052",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "119f73501597a052",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 7,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1609dd4f8f26f672",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1609dd4f8f26f672",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "16db2ac418eedf3c",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 23,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "16db2ac418eedf3c",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "176e363e3103b0dc",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "176e363e3103b0dc",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1924326d8adb4d18",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1924326d8adb4d18",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1937bbb5eb01dc5a",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1937bbb5eb01dc5a",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 11,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "199b03ab8382b0be",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 11,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "199b03ab8382b0be",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1b2593f4c235eabc",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1b2593f4c235eabc",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1c424f2f6e83c632",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 4,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1c424f2f6e83c632",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 6,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1ce1c220b97d95a3",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1ce1c220b97d95a3",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1e718eec7e9644bc",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 2,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1e718eec7e9644bc",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 2,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1fd373aaf3bf5122",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "1fd373aaf3bf5122",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "26524c97c4e681e1",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "26524c97c4e681e1",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "289c113b50fb0131",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 26,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "289c113b50fb0131",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "2f0d3e3e06befdd3",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 11,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "2f0d3e3e06befdd3",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "2f22583831a1bcd1",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 23,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "2f22583831a1bcd1",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 25,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "2f6500bd3dc8df7e",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "2f6500bd3dc8df7e",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "35a5732f0665017e",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "35a5732f0665017e",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "392f8fce011c5f20",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "392f8fce011c5f20",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "3a5eb06c8e2fd45a",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 10,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "3a5eb06c8e2fd45a",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4025de50b4dd7997",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4025de50b4dd7997",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4161cfa05c195218",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 29,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4161cfa05c195218",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4175d0f32c219eb9",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4175d0f32c219eb9",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 10,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "42c8993d869c3258",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "42c8993d869c3258",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 11,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "468b90e65228e9d7",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "468b90e65228e9d7",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "46ef01bd1f7d92e9",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 5,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "46ef01bd1f7d92e9",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 9,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "49f690d2f09a7cb4",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "49f690d2f09a7cb4",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4fdc6f49ac45819d",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 26,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "4fdc6f49ac45819d",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "51539fa9275ba9f8",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 15,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "51539fa9275ba9f8",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 5,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "536f0e79ccea1869",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 23,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "536f0e79ccea1869",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "55faa5ddd4d6653e",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "55faa5ddd4d6653e",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "56c42de6c9e1de5b",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 5,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "56c42de6c9e1de5b",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "587f625774144a63",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "587f625774144a63",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "59e4b0e3e29cb6f2",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "59e4b0e3e29cb6f2",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "5a5719c1f24af1b2",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "5a5719c1f24af1b2",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "5f3f38a987abc8ef",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 27,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "5f3f38a987abc8ef",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "68dd751864e99707",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "68dd751864e99707",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 10,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "69992f3f537c869e",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 28,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "69992f3f537c869e",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "6dd551d0eb931232",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "6dd551d0eb931232",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "725788193738f94d",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "725788193738f94d",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "72c75507b30f0a43",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 23,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "72c75507b30f0a43",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "74a81be9d71d355f",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 10,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "74a81be9d71d355f",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 25,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "813e3bbb7460696a",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "813e3bbb7460696a",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "819d988d1cf7ec56",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 15,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "819d988d1cf7ec56",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 4,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8280e254f6cb0f63",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 8,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8280e254f6cb0f63",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 7,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8727c43ecf7593bf",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8727c43ecf7593bf",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "89f53e9943ae0126",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 27,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "89f53e9943ae0126",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8de736b5cef3bf5e",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 7,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8de736b5cef3bf5e",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 7,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8f7404686085cc29",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "8f7404686085cc29",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "91384e6d3b1ebfbe",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 8,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "91384e6d3b1ebfbe",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "979dd06cd433ab33",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 11,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "979dd06cd433ab33",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9a27f0fd1f4168b7",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9a27f0fd1f4168b7",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9c11963a79ba99d7",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 8,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9c11963a79ba99d7",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9c75c8f1f0894ab1",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9c75c8f1f0894ab1",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9ea6669c43a76c46",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 9,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "9ea6669c43a76c46",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "a0bb6814e91cff11",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "a0bb6814e91cff11",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "a4bf68ed1078d297",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 4,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "a4bf68ed1078d297",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 7,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "a6422048a2614cc3",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 35,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "a6422048a2614cc3",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ab055290a4dc9e9b",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ab055290a4dc9e9b",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ac0caf914b2eebb7",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ac0caf914b2eebb7",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 4,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ac79782bdc040288",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ac79782bdc040288",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 10,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "acbb70c47b7fe0c2",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 28,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "acbb70c47b7fe0c2",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "acbbd278d42c86ec",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "acbbd278d42c86ec",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ae6d287818c7d59b",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "ae6d287818c7d59b",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 24,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "b86413baadad9458",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "b86413baadad9458",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "b975722c67976ca0",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "b975722c67976ca0",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "b9df226e793e29c8",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "b9df226e793e29c8",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "bd233808e48079a8",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "bd233808e48079a8",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "be32ac83ed6adfb9",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "be32ac83ed6adfb9",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 1,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "bf2b2e34b479e08a",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "bf2b2e34b479e08a",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "c58346ed4d7bf7f5",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "c58346ed4d7bf7f5",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "c7b43b858bc273f7",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 27,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "c7b43b858bc273f7",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "d6527c74ec2e8c83",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 32,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "d6527c74ec2e8c83",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "d8522c99778bb742",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "d8522c99778bb742",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "dabbf3b69d952e6e",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "dabbf3b69d952e6e",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "dec0cf59c9c97c2a",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 17,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "dec0cf59c9c97c2a",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e1a9bc23bf7b822c",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 7,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e1a9bc23bf7b822c",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 8,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e2808f4be8658245",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 12,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e2808f4be8658245",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 6,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e3ab5f5bf59b1ca0",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 10,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e3ab5f5bf59b1ca0",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 11,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 23,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e6f999c842f49e4f",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 27,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e6f999c842f49e4f",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e8544b207e7f5268",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "e8544b207e7f5268",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 11,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f1a9f3a4f9692109",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 10,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 21,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f1a9f3a4f9692109",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 5,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f230236bafb4ff5e",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 23,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f230236bafb4ff5e",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 15,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f36c12b5c2f5c1da",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f36c12b5c2f5c1da",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f3f64e8acccabd24",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 4,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f3f64e8acccabd24",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f6d5113c1d1bc560",
+      "strategy": "baseline",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 13,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f6d5113c1d1bc560",
+      "strategy": "memory",
+      "success": true,
+      "independently_verified": true,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 19,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f7b72e24fcf9599d",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f7b72e24fcf9599d",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 2,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 18,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f900cfa3f95b9548",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "f900cfa3f95b9548",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 16,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "fa36d0cd81b7c44c",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 20,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "fa36d0cd81b7c44c",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 1,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 24,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "fcad066d4c25a66a",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 4,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 25,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "fcad066d4c25a66a",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 14,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "fee76a6d68dd6fac",
+      "strategy": "baseline",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 0,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    },
+    {
+      "case_id": "fee76a6d68dd6fac",
+      "strategy": "memory",
+      "success": false,
+      "independently_verified": false,
+      "recomputed_backend_repeats": 3,
+      "actual_input_feedback_membership_and_state_passed": true,
+      "recomputed_completed_coq_checks": 22,
+      "recomputed_blocked": 0
+    }
+  ],
+  "interpretation": "Hard guards mechanically prevent repeat Coq submissions. Report model proposals, generations and tokens as well as success. Development-selected108 are not an unseen benchmark."
+}

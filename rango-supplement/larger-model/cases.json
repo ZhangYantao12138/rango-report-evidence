@@ -1,0 +1,869 @@
+{
+  "cases": [
+    {
+      "case_id": "ac0caf914b2eebb7",
+      "task_id": "test:5122",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "2f6500bd3dc8df7e",
+      "task_id": "test:5122",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "9a27f0fd1f4168b7",
+      "task_id": "test:6075",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "42c8993d869c3258",
+      "task_id": "test:6075",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "be32ac83ed6adfb9",
+      "task_id": "test:3093",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "392f8fce011c5f20",
+      "task_id": "test:3093",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "c6cbd71048ede4ad7258f065b77571f63d05b1aabec6eccafd90d1d760e1bae4"
+    },
+    {
+      "case_id": "1fd373aaf3bf5122",
+      "task_id": "test:39",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "4175d0f32c219eb9",
+      "task_id": "test:39",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "1e718eec7e9644bc",
+      "task_id": "test:2710",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "0697b0c35c9b325d",
+      "task_id": "test:2710",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "f6d5113c1d1bc560",
+      "task_id": "test:1533",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "74a81be9d71d355f",
+      "task_id": "test:1533",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "ae6d287818c7d59b",
+      "task_id": "test:927",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "b9df226e793e29c8",
+      "task_id": "test:927",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "f36c12b5c2f5c1da",
+      "task_id": "test:1354",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "d8522c99778bb742",
+      "task_id": "test:1354",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "dabbf3b69d952e6e",
+      "task_id": "test:3007",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "bf2b2e34b479e08a",
+      "task_id": "test:3007",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "59e4b0e3e29cb6f2",
+      "task_id": "test:9306",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "5cc0087427c0c11864ae7b43965e17f517d147e14f90c94735c85981016a2cea"
+    },
+    {
+      "case_id": "1b2593f4c235eabc",
+      "task_id": "test:9306",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "5cc0087427c0c11864ae7b43965e17f517d147e14f90c94735c85981016a2cea"
+    },
+    {
+      "case_id": "018d99314a240130",
+      "task_id": "test:10310",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "4f09afef33ce76f084abcac4d11434be9493ae1bbbaf76bf7f41ab5b19997eb7"
+    },
+    {
+      "case_id": "68dd751864e99707",
+      "task_id": "test:10310",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "4f09afef33ce76f084abcac4d11434be9493ae1bbbaf76bf7f41ab5b19997eb7"
+    },
+    {
+      "case_id": "4fdc6f49ac45819d",
+      "task_id": "test:3461",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "c7b43b858bc273f7",
+      "task_id": "test:3461",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "fb8df400cdd15fe01f87cf454c863ae5ed0c515fed4db2db418123024ebdf09f"
+    },
+    {
+      "case_id": "e2808f4be8658245",
+      "task_id": "test:6015",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "9c75c8f1f0894ab1",
+      "task_id": "test:6015",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "51539fa9275ba9f8",
+      "task_id": "test:664",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "819d988d1cf7ec56",
+      "task_id": "test:664",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "4161cfa05c195218",
+      "task_id": "test:7754",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "85078521faea938b73d8875680187a385dcddc845947b1842aa9c712dd6c9a40"
+    },
+    {
+      "case_id": "d6527c74ec2e8c83",
+      "task_id": "test:7754",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "85078521faea938b73d8875680187a385dcddc845947b1842aa9c712dd6c9a40"
+    },
+    {
+      "case_id": "04c5cafa9fe95d33",
+      "task_id": "test:1055",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "8280e254f6cb0f63",
+      "task_id": "test:1055",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "fcad066d4c25a66a",
+      "task_id": "test:5449",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "069cd4ad0859e0a2",
+      "task_id": "test:5449",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "56c42de6c9e1de5b",
+      "task_id": "test:8156",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "46ef01bd1f7d92e9",
+      "task_id": "test:8156",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "725788193738f94d",
+      "task_id": "test:231",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "d68256dfbb7f9a0cf81a885d8d7f5b59084a9e58183146a3afc3b7825d2d299e"
+    },
+    {
+      "case_id": "8f7404686085cc29",
+      "task_id": "test:231",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "d68256dfbb7f9a0cf81a885d8d7f5b59084a9e58183146a3afc3b7825d2d299e"
+    },
+    {
+      "case_id": "dec0cf59c9c97c2a",
+      "task_id": "test:8424",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "ac79782bdc040288",
+      "task_id": "test:8424",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "46d6ede1f98e5fb1ef4a4075984260d41eda99db32c3542eb45ee9b68463afca"
+    },
+    {
+      "case_id": "1924326d8adb4d18",
+      "task_id": "test:9323",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "a0bb6814e91cff11",
+      "task_id": "test:9323",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "69992f3f537c869e",
+      "task_id": "test:4895",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "e6f999c842f49e4f",
+      "task_id": "test:4895",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "6f722d72dd17c535607d298df6999185f8727421526423edfe967212aaf4594b"
+    },
+    {
+      "case_id": "2f22583831a1bcd1",
+      "task_id": "test:2925",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "9ce61a293caf2c637f2ad78f9da0128642ef22ee0b2461c54ce89737b5f7b9cf"
+    },
+    {
+      "case_id": "119f73501597a052",
+      "task_id": "test:2925",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "9ce61a293caf2c637f2ad78f9da0128642ef22ee0b2461c54ce89737b5f7b9cf"
+    },
+    {
+      "case_id": "00a8b910845828ac",
+      "task_id": "test:4629",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "26524c97c4e681e1",
+      "task_id": "test:4629",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "979dd06cd433ab33",
+      "task_id": "test:8948",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "468b90e65228e9d7",
+      "task_id": "test:8948",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "536f0e79ccea1869",
+      "task_id": "test:718",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "16db2ac418eedf3c",
+      "task_id": "test:718",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "acbbd278d42c86ec",
+      "task_id": "test:7273",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "d0c536715e669263901602d27ecffa11b4d38228278e2316d19fe7c10c68fe90"
+    },
+    {
+      "case_id": "f3f64e8acccabd24",
+      "task_id": "test:7273",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "d0c536715e669263901602d27ecffa11b4d38228278e2316d19fe7c10c68fe90"
+    },
+    {
+      "case_id": "4025de50b4dd7997",
+      "task_id": "test:3907",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "8727c43ecf7593bf",
+      "task_id": "test:3907",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "f794d328d1ab6ec78ac4250a576582a81692d3bd93a8966adba2497b451964ba"
+    },
+    {
+      "case_id": "e8544b207e7f5268",
+      "task_id": "test:5325",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "0dafcbf3caf4699d",
+      "task_id": "test:5325",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "813e3bbb7460696a",
+      "task_id": "test:3332",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "1609dd4f8f26f672",
+      "task_id": "test:3332",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "5a5719c1f24af1b2",
+      "task_id": "test:3588",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "49f690d2f09a7cb4",
+      "task_id": "test:3588",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "b86413baadad9458",
+      "task_id": "test:259",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "1ce1c220b97d95a3",
+      "task_id": "test:259",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "34c767796da0175d01f1e7b663a940e309f32fcfc97dff6e4e38e811504becdd"
+    },
+    {
+      "case_id": "0bc0502fecf542d9",
+      "task_id": "test:1827",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "ab055290a4dc9e9b",
+      "task_id": "test:1827",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "fee76a6d68dd6fac",
+      "task_id": "test:3943",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "c339d2c99d34c83e12996fba3a09c532c5242d50e4bb5205f8daad3a6f9ab029"
+    },
+    {
+      "case_id": "bd233808e48079a8",
+      "task_id": "test:3943",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "c339d2c99d34c83e12996fba3a09c532c5242d50e4bb5205f8daad3a6f9ab029"
+    },
+    {
+      "case_id": "2f0d3e3e06befdd3",
+      "task_id": "test:6424",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "199b03ab8382b0be",
+      "task_id": "test:6424",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "f230236bafb4ff5e",
+      "task_id": "test:5509",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "72c75507b30f0a43",
+      "task_id": "test:5509",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "b975722c67976ca0",
+      "task_id": "test:1701",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "0374909880a291d9",
+      "task_id": "test:1701",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "ef0e6749e0f3b67652436180049ef8e9f6ebd75dd97e014b2ff54f3a1ada83da"
+    },
+    {
+      "case_id": "a6422048a2614cc3",
+      "task_id": "test:4924",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "0b37a1e0eee2843d",
+      "task_id": "test:4924",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "f7b72e24fcf9599d",
+      "task_id": "test:2176",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "e005b1910689a5a5437b5515575ce36ece4028b3882eaee153bdc75f72ff5030"
+    },
+    {
+      "case_id": "c58346ed4d7bf7f5",
+      "task_id": "test:2176",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "e005b1910689a5a5437b5515575ce36ece4028b3882eaee153bdc75f72ff5030"
+    },
+    {
+      "case_id": "9c11963a79ba99d7",
+      "task_id": "test:242",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "91384e6d3b1ebfbe",
+      "task_id": "test:242",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "79334e44526d7ca52473d47fe5a522d5c12df1c4cecf7cb13262245eda5ab64b"
+    },
+    {
+      "case_id": "9ea6669c43a76c46",
+      "task_id": "test:9782",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "3a5eb06c8e2fd45a",
+      "task_id": "test:9782",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "4413c1c963f269c60a95b4b2d74b3aa1bd37f7649068c1de939f60f6d2f3b616"
+    },
+    {
+      "case_id": "8de736b5cef3bf5e",
+      "task_id": "test:7775",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "e1a9bc23bf7b822c",
+      "task_id": "test:7775",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "f900cfa3f95b9548",
+      "task_id": "test:8285",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "1937bbb5eb01dc5a",
+      "task_id": "test:8285",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "f1a9f3a4f9692109",
+      "task_id": "test:5038",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "e3ab5f5bf59b1ca0",
+      "task_id": "test:5038",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "e93318f98756027e5942077c557b238919464d05280c75f8423e421d65030dff"
+    },
+    {
+      "case_id": "587f625774144a63",
+      "task_id": "test:7924",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "176e363e3103b0dc",
+      "task_id": "test:7924",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "d18fb2ea8c0bd914a902cc8ed57529b34d7ed53a3e7c54231b5c82d2d61d675f"
+    },
+    {
+      "case_id": "289c113b50fb0131",
+      "task_id": "test:7800",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "5f3f38a987abc8ef",
+      "task_id": "test:7800",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "b8ee2bcfcab28be65edc3912a558930af377f5f3002276d264f173643ddc2fde"
+    },
+    {
+      "case_id": "6dd551d0eb931232",
+      "task_id": "test:9018",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "fa36d0cd81b7c44c",
+      "task_id": "test:9018",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "ext-lib",
+      "source_sha256": "8e86ac4cc62d69f451db1e03b2c22467543711f12596777ac2e41082358a6f12"
+    },
+    {
+      "case_id": "55faa5ddd4d6653e",
+      "task_id": "test:5913",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "huffman",
+      "source_sha256": "995c0490973107baee0bfa8842f4eb769a919b39580f81102f61aaaaede0cc5d"
+    },
+    {
+      "case_id": "35a5732f0665017e",
+      "task_id": "test:5913",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "huffman",
+      "source_sha256": "995c0490973107baee0bfa8842f4eb769a919b39580f81102f61aaaaede0cc5d"
+    },
+    {
+      "case_id": "a4bf68ed1078d297",
+      "task_id": "test:5733",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "1c424f2f6e83c632",
+      "task_id": "test:5733",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "hoare-tut",
+      "source_sha256": "880090164bed8cdff5fb4b29be7fdd016a9d588dfaeaecb9b0d8d9eb1c3c584b"
+    },
+    {
+      "case_id": "acbb70c47b7fe0c2",
+      "task_id": "test:4853",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 587,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    },
+    {
+      "case_id": "89f53e9943ae0126",
+      "task_id": "test:4853",
+      "model": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "seed": 588,
+      "project": "dblib",
+      "source_sha256": "7c8cdd3038b214ea92e9101cbaf6f1be62716abe1d9c7cd2c37937a52bafbdbb"
+    }
+  ],
+  "project_counts": {
+    "hoare-tut": 13,
+    "dblib": 13,
+    "ext-lib": 12,
+    "huffman": 12
+  },
+  "targets": [
+    "test:5122",
+    "test:6075",
+    "test:3093",
+    "test:39",
+    "test:2710",
+    "test:1533",
+    "test:927",
+    "test:1354",
+    "test:3007",
+    "test:9306",
+    "test:10310",
+    "test:3461",
+    "test:6015",
+    "test:664",
+    "test:7754",
+    "test:1055",
+    "test:5449",
+    "test:8156",
+    "test:231",
+    "test:8424",
+    "test:9323",
+    "test:4895",
+    "test:2925",
+    "test:4629",
+    "test:8948",
+    "test:718",
+    "test:7273",
+    "test:3907",
+    "test:5325",
+    "test:3332",
+    "test:3588",
+    "test:259",
+    "test:1827",
+    "test:3943",
+    "test:6424",
+    "test:5509",
+    "test:1701",
+    "test:4924",
+    "test:2176",
+    "test:242",
+    "test:9782",
+    "test:7775",
+    "test:8285",
+    "test:5038",
+    "test:7924",
+    "test:7800",
+    "test:9018",
+    "test:5913",
+    "test:5733",
+    "test:4853"
+  ],
+  "seeds": [
+    587,
+    588
+  ],
+  "checkpoint_repetition_penalty": 1.05,
+  "experiment_repetition_penalty": 1.1,
+  "generation_config_sha256": "a6c22ddbbc34debf272b005bc7c614f3b31896a2d2e626038d6c077849fb3cd4"
+}
